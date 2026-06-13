@@ -1,0 +1,2 @@
+# 强制所有文本文件用 LF 提交，避免 Windows CRLF 跨平台问题
+* text=auto eol=lf
